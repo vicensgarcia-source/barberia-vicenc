@@ -1,0 +1,47 @@
+body {
+      margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+          background: linear-gradient(135deg, #0f0f0f, #1c1c1c);
+            color: white;
+            }
+
+            .container {
+              max-width: 1000px;
+                margin: auto;
+                  padding: 20px;
+                  }
+
+                  h1 {
+                    text-align: center;
+                      margin-top: 30px;
+                      }
+
+                      .card {
+                        background: #111;
+                          border-radius: 15px;
+                            padding: 20px;
+                              box-shadow: 0 0 30px rgba(0,0,0,.6);
+                              }
+
+                              label {
+                                display: block;
+                                  margin-top: 15px;
+                                  }
+
+                                  input, select {
+                                    width: 100%;
+                                      padding: 12px;
+                                        margin-top: 5px;
+                                          border-radius: 8px;
+                                            border: none;
+                                              font-size: 16px;
+                                              }
+
+                                              #calendar {
+                                                margin-top: 30px;
+                                                  background: white;
+                                                    color: black;
+                                                      padding: 10px;
+                                                        border-radius: 12px;
+                                                        
+}
